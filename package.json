@@ -1,0 +1,9 @@
+{
+  "name": "shelfwise-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A library lending dashboard backed by a local JSON database.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

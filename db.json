@@ -1,0 +1,142 @@
+{
+  "books": [
+    {
+      "id": "b-101",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "category": "Fiction",
+      "isbn": "9780525559474",
+      "totalCopies": 5,
+      "availableCopies": 3
+    },
+    {
+      "id": "b-102",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Personal growth",
+      "isbn": "9780735211292",
+      "totalCopies": 4,
+      "availableCopies": 3
+    },
+    {
+      "id": "b-103",
+      "title": "Educated",
+      "author": "Tara Westover",
+      "category": "Memoir",
+      "isbn": "9780399590504",
+      "totalCopies": 3,
+      "availableCopies": 2
+    },
+    {
+      "id": "b-104",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "category": "Science fiction",
+      "isbn": "9780593135204",
+      "totalCopies": 4,
+      "availableCopies": 3
+    },
+    {
+      "id": "b-105",
+      "title": "The Design of Everyday Things",
+      "author": "Don Norman",
+      "category": "Design",
+      "isbn": "9780465050659",
+      "totalCopies": 2,
+      "availableCopies": 2
+    },
+    {
+      "id": "b-106",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "category": "Science",
+      "isbn": "9780553380163",
+      "totalCopies": 3,
+      "availableCopies": 2
+    }
+  ],
+  "members": [
+    {
+      "id": "m-201",
+      "name": "Olivia Rhye",
+      "email": "olivia.rhye@example.com",
+      "initials": "OR"
+    },
+    {
+      "id": "m-202",
+      "name": "Phoenix Baker",
+      "email": "phoenix.baker@example.com",
+      "initials": "PB"
+    },
+    {
+      "id": "m-203",
+      "name": "Lana Steiner",
+      "email": "lana.steiner@example.com",
+      "initials": "LS"
+    },
+    {
+      "id": "m-204",
+      "name": "Demi Wilkinson",
+      "email": "demi.wilkinson@example.com",
+      "initials": "DW"
+    }
+  ],
+  "loans": [
+    {
+      "id": "l-301",
+      "bookId": "b-101",
+      "memberId": "m-201",
+      "checkedOutAt": "2026-12-02",
+      "dueAt": "2026-12-16",
+      "returnedAt": null
+    },
+    {
+      "id": "l-302",
+      "bookId": "b-102",
+      "memberId": "m-202",
+      "checkedOutAt": "2026-11-10",
+      "dueAt": "2026-11-24",
+      "returnedAt": null
+    },
+    {
+      "id": "l-303",
+      "bookId": "b-103",
+      "memberId": "m-203",
+      "checkedOutAt": "2026-12-04",
+      "dueAt": "2026-12-18",
+      "returnedAt": null
+    },
+    {
+      "id": "l-304",
+      "bookId": "b-104",
+      "memberId": "m-204",
+      "checkedOutAt": "2026-11-28",
+      "dueAt": "2026-12-12",
+      "returnedAt": null
+    },
+    {
+      "id": "l-305",
+      "bookId": "b-105",
+      "memberId": "m-201",
+      "checkedOutAt": "2026-10-12",
+      "dueAt": "2026-10-26",
+      "returnedAt": "2026-10-24"
+    },
+    {
+      "id": "l-306",
+      "bookId": "b-106",
+      "memberId": "m-202",
+      "checkedOutAt": "2026-11-02",
+      "dueAt": "2026-11-16",
+      "returnedAt": "2026-11-14"
+    },
+    {
+      "id": "l-307",
+      "bookId": "b-101",
+      "memberId": "m-203",
+      "checkedOutAt": "2026-11-18",
+      "dueAt": "2026-12-02",
+      "returnedAt": null
+    }
+  ]
+}
